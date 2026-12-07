@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://br.linkedin.com/in/leonardo-gibertoni-b9b041329"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Gibertoni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gibertonileo@gmail.com"><img src="https://img.shields.io/badge/E--mail-gibertonileo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://discord.gg/mHxqrgPcb"><img src="https://img.shields.io/badge/Discord-Subarashi%20Hub-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: Subarashi Hub"></a>
 </p>
 
 ## 👋 Sobre mim
