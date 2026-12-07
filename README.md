@@ -1,23 +1,66 @@
 <img src="banner.avif" width="100%" alt="Leonardo Gibertoni, Fullstack Developer">
 
-Desenvolvedor Full Stack, construo sites e aplicações web utilizando **Angular, C# e SQL**. Gosto de vibe coding, explorando novas ideias e usando IA para transformar conceitos em projetos funcionais. Atualmente, curso Análise e Desenvolvimento de Sistemas (ADS) na **Fatec Taquaritinga**, sempre buscando aprender novas tecnologias e evoluir como desenvolvedor.
+<p align="center">
+  <a href="https://www.youtube.com/@leosubarashi"><img src="https://img.shields.io/badge/YouTube-Leo%20Subarashi-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://br.linkedin.com/in/leonardo-gibertoni-b9b041329"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Gibertoni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:gibertonileo@gmail.com"><img src="https://img.shields.io/badge/E--mail-gibertonileo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
-## Atualmente
+## 👋 Sobre mim
 
-- Estudando na faculdade de Análise e Desenvolvimento de Sistemas (ADS)
-- Aprendendo vibecoding
+Sou desenvolvedor **Full Stack** e construo sites e aplicações web com **Angular, C# e SQL**. Trabalho na **CodeCycle**, onde uso o **Claude Code** no dia a dia para transformar ideias em projetos funcionais. Gosto de vibe coding e de explorar o que a IA consegue fazer no desenvolvimento de software.
 
-## Projetos
+Curso **Análise e Desenvolvimento de Sistemas (ADS)** na **Fatec Taquaritinga**, sempre buscando aprender novas tecnologias e evoluir como desenvolvedor.
 
-<a href="https://leogibertoni.github.io/Portfolio/"><img src="assets/cards/portfolio.svg" width="49%" alt="RoadMap HTML: primeiro projeto do RoadMap, feito com HTML5 e CSS."></a>
+<details>
+<summary>🇺🇸 <b>English</b></summary>
+<br>
+
+I'm a **Full Stack developer** building websites and web applications with **Angular, C# and SQL**. I work at **CodeCycle**, where I use **Claude Code** every day. My latest work project was chatbot automation and integrations with **BotMaker**. I'm studying Systems Analysis and Development (ADS) at **Fatec Taquaritinga**. On the side, I run the **[Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/)**, a bilingual wiki for Roblox games.
+
+</details>
+
+## 🚀 Atualmente
+
+- 💼 **CodeCycle:** desenvolvimento com IA, usando o Claude Code diariamente
+- 🤖 **Último projeto no trabalho:** automação de chatbots e integrações com o **BotMaker**
+- 🎮 **Projeto pessoal:** [Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/), wiki bilíngue de jogos do Roblox
+- 🎓 **Faculdade:** Análise e Desenvolvimento de Sistemas (ADS) na Fatec Taquaritinga
+
+## 🛠️ Stack
+
+**Front-end**
+
+<img src="https://skillicons.dev/icons?i=angular,react,ts,js,html,css&theme=dark" alt="Angular, React, TypeScript, JavaScript, HTML, CSS">
+
+**Back-end e dados**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,python&theme=dark" alt="C#, .NET, Python">
+
+**Cloud, IA e ferramentas**
+
+<img src="https://skillicons.dev/icons?i=cloudflare,git,github,vscode,visualstudio&theme=dark" alt="Cloudflare, Git, GitHub, VS Code, Visual Studio">
+
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL"> <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/BotMaker-1E1E2E?style=for-the-badge&logo=chatbot&logoColor=white" alt="BotMaker">
+
+## ⭐ Projeto em destaque
+
+<a href="https://robloxgames.gibertonileo.workers.dev/"><img src="assets/cards/roblox-games-hub.svg" width="100%" alt="Roblox Games Hub: wikis bilíngues de jogos do Roblox, começando por Anime Crusaders X."></a>
+
+**[Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/)** é um hub de wikis para jogos do Roblox, em **português e inglês**. O primeiro jogo é o **Anime Crusaders X**, com tier lists, composições de time, evoluções, itens, passivas, desafios e códigos.
+
+- Feito com **JavaScript puro** e scripts de build em **Python**
+- Hospedado na **Cloudflare**
+
+<a href="https://robloxgames.gibertonileo.workers.dev/"><img src="https://img.shields.io/badge/Abrir%20o%20site-robloxgames-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Abrir o site"></a>
+
+## 📂 Outros projetos
+
+<a href="https://leogibertoni.github.io/Portfolio/"><img src="assets/cards/portfolio.svg" width="49%" alt="Portfólio: meu portfólio pessoal, com tema claro e escuro e filtro de projetos."></a>
 <a href="https://leogibertoni.github.io/Projeto-Roadmap"><img src="assets/cards/projeto-javascript.svg" width="49%" alt="RoadMap JS: segundo projeto do RoadMap, agora com JavaScript."></a>
 <a href="https://leogibertoni.github.io/Projeto-IHC/"><img src="assets/cards/projeto3.svg" width="49%" alt="Loja de Hardware: vitrine de produtos de informática, feita com HTML."></a>
 <a href="https://leogibertoni.github.io/GestaoDeEscolas/index.html"><img src="assets/cards/projeto4.svg" width="49%" alt="SchoolManager: sistema escolar com acesso por perfil, feito com HTML."></a>
 
-## Stack
+## 📫 Contato
 
-![Stack](https://skillicons.dev/icons?i=angular,react,cs,dotnet,js,ts,html,css,git,github,vscode,visualstudio&theme=dark&perline=12)
-
-## Contato
-
-[gibertonileo@gmail.com](mailto:gibertonileo@gmail.com) &nbsp;&nbsp; [LinkedIn](https://br.linkedin.com/in/leonardo-gibertoni-b9b041329?trk=people-guest_people_search-card)
+Quer conversar sobre um projeto ou trocar ideias? Me chama no [LinkedIn](https://br.linkedin.com/in/leonardo-gibertoni-b9b041329) ou por [e-mail](mailto:gibertonileo@gmail.com). Também posto vídeos no canal **[Leo Subarashi](https://www.youtube.com/@leosubarashi)** no YouTube.
