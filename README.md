@@ -1,14 +1,13 @@
 <img src="banner.avif" width="100%" alt="Leonardo Gibertoni, Fullstack Developer">
 
 <p align="center">
-  <a href="https://www.youtube.com/@leosubarashi"><img src="https://img.shields.io/badge/YouTube-Leo%20Subarashi-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://br.linkedin.com/in/leonardo-gibertoni-b9b041329"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Gibertoni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:gibertonileo@gmail.com"><img src="https://img.shields.io/badge/E--mail-gibertonileo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
 ## 👋 Sobre mim
 
-Sou desenvolvedor **Full Stack** e construo sites e aplicações web com **Angular, C# e SQL**. Trabalho na **CodeCycle**, onde uso o **Claude Code** no dia a dia para transformar ideias em projetos funcionais. Gosto de vibe coding e de explorar o que a IA consegue fazer no desenvolvimento de software.
+Sou desenvolvedor **Full Stack** e construo sites e aplicações web com **Angular, C# e SQL**. Trabalho na **CodeCycle** e tenho experiência com **BotMaker**, em automação de chatbots e integrações. Gosto de vibe coding e de explorar o que a IA consegue fazer no desenvolvimento de software.
 
 Curso **Análise e Desenvolvimento de Sistemas (ADS)** na **Fatec Taquaritinga**, sempre buscando aprender novas tecnologias e evoluir como desenvolvedor.
 
@@ -16,14 +15,14 @@ Curso **Análise e Desenvolvimento de Sistemas (ADS)** na **Fatec Taquaritinga**
 <summary>🇺🇸 <b>English</b></summary>
 <br>
 
-I'm a **Full Stack developer** building websites and web applications with **Angular, C# and SQL**. I work at **CodeCycle**, where I use **Claude Code** every day. My latest work project was chatbot automation and integrations with **BotMaker**. I'm studying Systems Analysis and Development (ADS) at **Fatec Taquaritinga**. On the side, I run the **[Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/)**, a bilingual wiki for Roblox games.
+I'm a **Full Stack developer** building websites and web applications with **Angular, C# and SQL**. I work at **CodeCycle** and have experience with **BotMaker** chatbot automation and integrations. I'm studying Systems Analysis and Development (ADS) at **Fatec Taquaritinga**. On the side, I run the **[Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/)**, a bilingual wiki for Roblox games.
 
 </details>
 
 ## 🚀 Atualmente
 
-- 💼 **CodeCycle:** desenvolvimento com IA, usando o Claude Code diariamente
-- 🤖 **Último projeto no trabalho:** automação de chatbots e integrações com o **BotMaker**
+- 💼 Trabalhando na **CodeCycle**
+- 🤖 Experiência com **BotMaker**: automação de chatbots e integrações
 - 🎮 **Projeto pessoal:** [Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/), wiki bilíngue de jogos do Roblox
 - 🎓 **Faculdade:** Análise e Desenvolvimento de Sistemas (ADS) na Fatec Taquaritinga
 
@@ -63,4 +62,4 @@ I'm a **Full Stack developer** building websites and web applications with **Ang
 
 ## 📫 Contato
 
-Quer conversar sobre um projeto ou trocar ideias? Me chama no [LinkedIn](https://br.linkedin.com/in/leonardo-gibertoni-b9b041329) ou por [e-mail](mailto:gibertonileo@gmail.com). Também posto vídeos no canal **[Leo Subarashi](https://www.youtube.com/@leosubarashi)** no YouTube.
+Quer conversar sobre um projeto ou trocar ideias? Me chama no [LinkedIn](https://br.linkedin.com/in/leonardo-gibertoni-b9b041329) ou por [e-mail](mailto:gibertonileo@gmail.com).
