@@ -22,9 +22,19 @@ I'm a **Full Stack developer** building websites and web applications with **Ang
 ## 🚀 Atualmente
 
 - 💼 Trabalhando na **CodeCycle**
-- 🤖 Experiência com **BotMaker**: automação de chatbots e integrações
 - 🎮 **Projeto pessoal:** [Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/), wiki bilíngue de jogos do Roblox
 - 🎓 **Faculdade:** Análise e Desenvolvimento de Sistemas (ADS) na Fatec Taquaritinga
+
+## 💡 Experiência
+
+- 🅰️ **Angular:** front-end de sites e aplicações web
+- ⚙️ **C# e .NET:** back-end e APIs
+- 🗄️ **SQL:** modelagem e consultas em bancos de dados
+- ⚛️ **React:** interfaces web
+- 🤖 **BotMaker:** automação de chatbots e integrações
+- ✨ **Vibe coding e IA:** uso de IA para tirar ideias do papel e criar projetos funcionais
+- ☁️ **Cloudflare:** publicação de sites, como o Roblox Games Hub
+- 🐍 **Python:** scripts de automação e build
 
 ## 🛠️ Stack
 
