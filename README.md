@@ -1,4 +1,4 @@
-<img src="banner.avif" width="100%" alt="Leonardo Gibertoni, Fullstack Developer">
+<img src="assets/banner.svg" width="100%" alt="Leonardo Gibertoni, Desenvolvedor Full Stack: Angular, C#, SQL, React e IA">
 
 <p align="center">
   <a href="https://br.linkedin.com/in/leonardo-gibertoni-b9b041329"><img src="https://img.shields.io/badge/LinkedIn-Leonardo%20Gibertoni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -54,7 +54,7 @@ I'm a **Full Stack developer** building websites and web applications with **Ang
 
 ## ⭐ Projeto em destaque
 
-<a href="https://robloxgames.gibertonileo.workers.dev/"><img src="assets/cards/roblox-games-hub.svg" width="100%" alt="Roblox Games Hub: wikis bilíngues de jogos do Roblox, começando por Anime Crusaders X."></a>
+<a href="https://robloxgames.gibertonileo.workers.dev/"><img src="assets/cards/roblox-games-hub-v2.svg" width="100%" alt="Roblox Games Hub: wikis bilíngues de jogos do Roblox, começando por Anime Crusaders X."></a>
 
 **[Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/)** é um hub de wikis para jogos do Roblox, em **português e inglês**. O primeiro jogo é o **Anime Crusaders X**, com tier lists, composições de time, evoluções, itens, passivas, desafios e códigos.
 
