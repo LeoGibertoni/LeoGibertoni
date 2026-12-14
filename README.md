@@ -66,14 +66,10 @@ I'm a **Full Stack developer** building websites and web applications with **Ang
 
 ## 📂 Outros projetos
 
-<a href="https://leogibertoni.github.io/Portfolio/"><img src="assets/cards/portfolio.svg" width="49%" alt="Portfólio: meu portfólio pessoal, com tema claro e escuro e filtro de projetos."></a>
+<a href="https://subarashihub.com/portfolio/"><img src="assets/cards/portfolio.svg" width="49%" alt="Portfólio: meu portfólio pessoal, com tema claro e escuro e filtro de projetos."></a>
 <a href="https://subarashihub.com/portfolio/chatbot/"><img src="assets/cards/botflow.svg" width="49%" alt="BotFlow: simulador de chatbot com fluxo visual e log de integrações."></a>
 <a href="https://subarashihub.com/portfolio/financas/"><img src="assets/cards/finora.svg" width="49%" alt="Finora: controle financeiro com gráficos, categorias e filtros."></a>
 <a href="https://subarashihub.com/portfolio/kanban/"><img src="assets/cards/taskboard.svg" width="49%" alt="Taskboard: quadro Kanban com arrastar e soltar, prioridades e busca."></a>
-<a href="https://leogibertoni.github.io/Projeto-Roadmap"><img src="assets/cards/projeto-javascript.svg" width="49%" alt="RoadMap JS: segundo projeto do RoadMap, agora com JavaScript."></a>
-<a href="https://leogibertoni.github.io/Projeto-IHC/"><img src="assets/cards/projeto3.svg" width="49%" alt="Loja de Hardware: vitrine de produtos de informática, feita com HTML."></a>
-
-<p align="center"><a href="https://leogibertoni.github.io/GestaoDeEscolas/index.html"><img src="assets/cards/projeto4.svg" width="49%" alt="SchoolManager: sistema escolar com acesso por perfil, feito com HTML."></a></p>
 
 ## 📫 Contato
 
