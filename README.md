@@ -16,14 +16,14 @@ Curso **Análise e Desenvolvimento de Sistemas (ADS)** na **Fatec Taquaritinga**
 <summary>🇺🇸 <b>English</b></summary>
 <br>
 
-I'm a **Full Stack developer** building websites and web applications with **Angular, C# and SQL**. I work at **CodeCycle** and have experience with **BotMaker** chatbot automation and integrations. I'm studying Systems Analysis and Development (ADS) at **Fatec Taquaritinga**. On the side, I run the **[Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/)**, a bilingual wiki for Roblox games.
+I'm a **Full Stack developer** building websites and web applications with **Angular, C# and SQL**. I work at **CodeCycle** and have experience with **BotMaker** chatbot automation and integrations. I'm studying Systems Analysis and Development (ADS) at **Fatec Taquaritinga**. On the side, I run **[Subarashi Hub](https://www.subarashihub.com/)**, bilingual wikis and guides for Roblox, Steam and other games.
 
 </details>
 
 ## 🚀 Atualmente
 
 - 💼 Trabalhando na **CodeCycle**
-- 🎮 **Projeto pessoal:** [Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/), wiki bilíngue de jogos do Roblox
+- 🎮 **Projeto pessoal:** [Subarashi Hub](https://www.subarashihub.com/), wikis e guias bilíngues de jogos do Roblox, Steam e mais
 - 🎓 **Faculdade:** Análise e Desenvolvimento de Sistemas (ADS) na Fatec Taquaritinga
 
 ## 💡 Experiência
@@ -34,7 +34,7 @@ I'm a **Full Stack developer** building websites and web applications with **Ang
 - ⚛️ **React:** interfaces web
 - 🤖 **BotMaker:** automação de chatbots e integrações
 - ✨ **Vibe coding e IA:** uso de IA para tirar ideias do papel e criar projetos funcionais
-- ☁️ **Cloudflare:** publicação de sites, como o Roblox Games Hub
+- ☁️ **Cloudflare:** publicação de sites, como o Subarashi Hub
 - 🐍 **Python:** scripts de automação e build
 
 ## 🛠️ Stack
@@ -55,14 +55,14 @@ I'm a **Full Stack developer** building websites and web applications with **Ang
 
 ## ⭐ Projeto em destaque
 
-<a href="https://robloxgames.gibertonileo.workers.dev/"><img src="assets/cards/roblox-games-hub-v2.svg" width="100%" alt="Roblox Games Hub: wikis bilíngues de jogos do Roblox, começando por Anime Crusaders X."></a>
+<a href="https://www.subarashihub.com/"><img src="assets/cards/subarashi-hub.svg" width="100%" alt="Subarashi Hub: wikis e guias de jogos do Roblox, Steam e mais."></a>
 
-**[Roblox Games Hub](https://robloxgames.gibertonileo.workers.dev/)** é um hub de wikis para jogos do Roblox, em **português e inglês**. O primeiro jogo é o **Anime Crusaders X**, com tier lists, composições de time, evoluções, itens, passivas, desafios e códigos.
+**[Subarashi Hub](https://www.subarashihub.com/)** reúne wikis e guias de jogos do Roblox, Steam e mais, em **português e inglês**. Hoje tem **Anime Crusaders X** e **Anime Pixel Legends** (Roblox) e **Path of Exile 2** (PC), com tier lists, times, evoluções, itens, códigos e guias.
 
 - Feito com **JavaScript puro** e scripts de build em **Python**
 - Hospedado na **Cloudflare**
 
-<a href="https://robloxgames.gibertonileo.workers.dev/"><img src="https://img.shields.io/badge/Abrir%20o%20site-robloxgames-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Abrir o site"></a>
+<a href="https://www.subarashihub.com/"><img src="https://img.shields.io/badge/Abrir%20o%20site-subarashihub.com-C9A227?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Abrir o site"></a>
 
 ## 📂 Outros projetos
 
