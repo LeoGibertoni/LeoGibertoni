@@ -66,7 +66,7 @@ I'm a **Full Stack developer** building websites and web applications with **Ang
 
 ## 📂 Outros projetos
 
-<a href="https://subarashihub.com/portfolio/"><img src="assets/cards/portfolio.svg" width="49%" alt="Portfólio: meu portfólio pessoal, com tema claro e escuro e filtro de projetos."></a>
+<a href="https://subarashihub.com/portfolio/"><img src="assets/cards/portfolio-v2.svg" width="49%" alt="Portfólio: meu portfólio pessoal, com tema claro e escuro e filtro de projetos."></a>
 <a href="https://subarashihub.com/portfolio/chatbot/"><img src="assets/cards/botflow.svg" width="49%" alt="BotFlow: simulador de chatbot com fluxo visual e log de integrações."></a>
 <a href="https://subarashihub.com/portfolio/financas/"><img src="assets/cards/finora.svg" width="49%" alt="Finora: controle financeiro com gráficos, categorias e filtros."></a>
 <a href="https://subarashihub.com/portfolio/kanban/"><img src="assets/cards/taskboard.svg" width="49%" alt="Taskboard: quadro Kanban com arrastar e soltar, prioridades e busca."></a>
